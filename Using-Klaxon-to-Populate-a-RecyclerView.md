@@ -1,0 +1,1 @@
+**On this page we will explore a basic example of creating simple loops to populate a RecyclerView in Android**
