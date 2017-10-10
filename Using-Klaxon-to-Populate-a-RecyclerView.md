@@ -2,6 +2,7 @@
 
 To start with we will need some JSON To play with. Here is an example of some live data we are going to be using.
 
+```json
 {
     "events": [{
                 "category": "NON-RELIGIOUS ORGANIZATIONS"
@@ -28,3 +29,4 @@ To start with we will need some JSON To play with. Here is an example of some li
                             "news_start_listing": "",
                             "news_start_date": "1507669200",
                             "news_expiration": "1507672800",
+```
