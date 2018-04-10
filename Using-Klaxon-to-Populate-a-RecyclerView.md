@@ -2,7 +2,7 @@
 
 To start with we will need some JSON To play with. Here is an example of some live data we are going to be using.
 
-```json
+``` js
 {
     "events": [{
                 "category": "NON-RELIGIOUS ORGANIZATIONS"
